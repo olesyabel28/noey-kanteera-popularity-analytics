@@ -1,9 +1,9 @@
 # 📊 Кросс-платформенная аналитика популярности и оценка эффективности событий (Event Study)
 
-![Python](https://shields.io)
-![SQLite](https://shields.io)
-![Pandas](https://shields.io)
-![SciPy](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-Statistics-8CAAE6?logo=scipy&logoColor=white)
 
 ## 🎯 Цель проекта
 Провести комплексное исследование медийной популярности тайской актрисы **Ной Кантиры (*Noey Kanteera Watcharathadsanakul*)** на основе открытых цифровых следов за **2025–2026 гг.**, оценить влияние релизов и фан-ивентов на приток новой аудитории (Event Study / Uplift-анализ) и построить сценарный прогноз на **2027–2028 гг.**
